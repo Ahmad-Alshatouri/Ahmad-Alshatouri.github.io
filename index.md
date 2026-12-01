@@ -1,5 +1,5 @@
 ---
-title:Ahmad-Alshatouri
+title: Ahmad-Alshatouri
 ---
 
 # Hi, I'm Ahmad-Alshatouri 👋
